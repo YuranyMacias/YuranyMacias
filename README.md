@@ -14,7 +14,7 @@
 ##  Tecnologías y Herramientas
 
 ### **Lenguajes de Programación**
-`Java`  `JavaScript` `SQL` `Bash`
+`Java`  `JavaScript` `SQL` 
 
 ### **Bases de Datos**
 `MySQL`  `Oracle APEX` `MongoDB`
@@ -24,17 +24,13 @@
 
 ---
 
-## 🌟 Proyectos Destacados
-
-* 📂 **[Nombre de tu proyecto 1]** - Breve descripción (ej. *Sistema de escritorio para gestión de inventarios y ventas desarrollado en Java y MySQL*).
-* 📊 **[Nombre de tu proyecto 2]** - Breve descripción (ej. *Dashboard interactivo de carga ambiental y análisis de datos en Python y Streamlit*).
-* 🛠️ **[Nombre de tu proyecto 3]** - Breve descripción (ej. *Script de automatización de respaldos en Bash con verificación de checksums*).
+##  Proyectos Destacados
 
 ---
 
-## 📫 Contacto & Redes
-* 💼 **LinkedIn:** (https://linkedin.com/in/tu-perfil)
-* 📧 **Correo Electrónico:** (yuranymacias02@gmail.com)
+##  Contacto & Redes
+*  **LinkedIn:** 
+*  **Correo Electrónico:** (yuranymacias02@gmail.com)
 <!--
 **YuranyMacias/YuranyMacias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
